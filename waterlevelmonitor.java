@@ -13,7 +13,7 @@ public class waterlevelmonitor
         System.out.println("enter the water level");
         
         double waterlevel= scan.nextDouble();
-        String level =(waterlevel>=1000)?"WARNING: Water level has reached 1000L":"Normal";
+        String level =(waterlevel>=500)?"WARNING: Water level has reached 1000L":"Normal";
         System.out.println(level);
     }
 }
