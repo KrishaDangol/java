@@ -15,5 +15,7 @@ public class LiteralPractice
         System.out.println("Long value: " + bigNumber);
         System.out.println("Float value: " + floatValue);
         System.out.println("Unicode char value: " + copyrightSymbol);
+        
+        
     }
 }
